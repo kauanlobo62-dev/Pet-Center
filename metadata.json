@@ -1,0 +1,6 @@
+{
+  "name": "Pet Center Divinópolis",
+  "description": "Cuidando de quem você ama! Pet shop no Centro de Divinópolis com banho, tosa, nutrição premium e atendimento pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

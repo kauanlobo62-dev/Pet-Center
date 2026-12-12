@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-950: #061226;
+  --color-navy-900: #0A1E42;
+  --color-navy-800: #112D60;
+  --color-cobalt-600: #006CB5;
+  --color-crimson-600: #D91E2A;
+  --color-crimson-700: #B8141F;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #0A1931;
+    background-color: #FFFFFF;
+    scroll-padding-top: 4.5rem;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Subtle photographic film grain for the dark midnight blue cinematic frames */
+.cinema-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
